@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lugares Ocultos - Maya IA</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- Header fijo -->
+<header class="app-header">
+    <h1>📖 Lugares Ocultos</h1>
+    <div class="status">
+        <span class="status-dot"></span> Maya IA Online
+    </div>
+</header>
+
+<!-- Contenido -->
+<div class="app-container">
+    <!-- Chat en cuadrado -->
+    <div class="chat-wrapper">
+
+        <!-- Cabecera del chat -->
+        <div class="chat-header">
+            <img src="Maya_IA.png" alt="Maya IA" class="chat-avatar">
+            <div class="chat-info">
+                <h2>Maya - Tu guía IA</h2>
+                <p>Especialista en lugares ocultos y turismo alternativo</p>
+            </div>
+        </div>
+
+        <main class="chat-container">
+            <div id="chat-box" class="chat-box">
+                <!-- Usuario -->
+                <div class="mensaje usuario">
+                    📍 Muéstrame lugares ocultos cerca de mi ubicación actual
+                </div>
+
+                <!-- Agente -->
+                <div class="mensaje agente">
+                    He encontrado varios lugares únicos que coinciden con tu búsqueda.
+                    Estos sitios han sido verificados por nuestra comunidad y tienen excelentes valoraciones.
+
+                    <!-- Tarjeta -->
+                    <div class="card-lugar">
+                        <h4>Palacio de la Música Catalana - Azotea <span class="estrella">⭐ 4.9</span></h4>
+                        <p>Acceso exclusivo a la azotea con vistas únicas del Eixample.
+                            Solo disponible en visitas guiadas especiales.</p>
+                        <div class="card-tags">
+                            <span class="tag">🎶 Música</span>
+                            <span class="tag">🏛 Patrimonio</span>
+                            <span class="tag">👀 Vistas</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Input -->
+        <footer class="chat-input">
+            <input type="text" id="mensaje" placeholder="Pregunta sobre lugares ocultos..." />
+            <button id="enviar">➤</button>
+        </footer>
+    </div>
+
+    <!-- Barra lateral -->
+    <aside class="sidebar">
+        <h3>🚀 Acciones Rápidas</h3>
+        <button class="quick-btn">📍 Lugares cerca de mí</button>
+        <button class="quick-btn">🔥 Tendencias actuales</button>
+        <button class="quick-btn">☀️ Según el clima</button>
+        <button class="quick-btn">💰 Por presupuesto</button>
+        <button class="quick-btn">🎲 Sorpréndeme</button>
+
+        <h3>⚙️ Preferencias IA</h3>
+        <label class="switch">
+            <input type="checkbox">
+            <span class="slider"></span>
+            <span class="switch-text">Notificaciones push</span>
+        </label>
+
+        <label class="switch">
+            <input type="checkbox">
+            <span class="slider"></span>
+            <span class="switch-text">Sugerencias personalizadas</span>
+        </label>
+
+        <label class="switch">
+            <input type="checkbox">
+            <span class="slider"></span>
+            <span class="switch-text">Modo solo lugares gratuitos</span>
+        </label>
+
+        <label class="switch">
+            <input type="checkbox">
+            <span class="slider"></span>
+            <span class="switch-text">Incluir lugares nocturnos</span>
+        </label>
+
+        <!-- Búsquedas recientes -->
+        <div class="sidebar-section">
+            <h3>🕒 Búsquedas Recientes</h3>
+            <div class="recent-searches">
+                <button>Miradores secretos Madrid</button>
+                <button>Cafés con historia</button>
+                <button>Arte urbano Barcelona</button>
+                <button>Playas vírgenes Mallorca</button>
+            </div>
+        </div>
+
+        <!-- Estado de Maya -->
+        <div class="sidebar-section">
+            <h3>🧠 Estado de Maya</h3>
+            <div class="estado-maya">
+                <p>Conocimiento actualizado: <span>99.2%</span></p>
+                <p>Lugares en base de datos: <span>15,847</span></p>
+                <p>Precisión recomendaciones: <span>96.8%</span></p>
+            </div>
+        </div>
+    </aside>
+</div>
+<script src="scripts.js"></script>
+
+</body>
+</html>
