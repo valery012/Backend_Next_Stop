@@ -64,9 +64,9 @@ public class PlaceController {
     @ApiResponse(responseCode = "201", description = "Lugar creado exitosamente")
     @PostMapping
     public ResponseEntity<Place> createPlace(@RequestBody Place place) {
-        System.err.println("🗺️ Place recibido: name=" + place.getName() + ", lat=" + place.getLatitude() + ", lon=" + place.getLongitude());
+        System.err.println("🗺️ Place recibido: name=" + place.getName() + ", photoUrl=" + place.getPhotoUrl() + ", lat=" + place.getLatitude() + ", lon=" + place.getLongitude());
         Place saved = service.save(place);
-        System.err.println("📍 Place guardado: id=" + saved.getId() + ", lat=" + saved.getLatitude() + ", lon=" + saved.getLongitude());
+        System.err.println("📍 Place guardado: id=" + saved.getId() + ", photoUrl=" + saved.getPhotoUrl() + ", lat=" + saved.getLatitude() + ", lon=" + saved.getLongitude());
         return new ResponseEntity<>(saved, HttpStatus.CREATED);
     }
 

@@ -36,9 +36,9 @@ public class PlaceService {
         return repository.findById(id).orElse(null);
     }
 
-    // Obtener todos los lugares
+    // Obtener todos los lugares ordenados por más recientes
     public List<Place> findAll() {
-        return repository.findAll();
+        return repository.findAllByOrderByIdDesc();
     }
 
     // Actualizar un lugar existente
@@ -131,23 +131,23 @@ public class PlaceService {
         return false;
     }
 
-    // Buscar lugares pendientes
+    // Buscar lugares pendientes (más recientes primero)
     public List<Place> findPendingPlaces() {
-        return repository.findAll().stream()
+        return repository.findAllByOrderByIdDesc().stream()
                 .filter(place -> place.getStatus() == PlaceStatus.PENDING)
                 .toList();
     }
 
-    // Buscar lugares aceptados
+    // Buscar lugares aceptados (más recientes primero)
     public List<Place> findAcceptedPlaces() {
-        return repository.findAll().stream()
+        return repository.findAllByOrderByIdDesc().stream()
                 .filter(place -> place.getStatus() == PlaceStatus.ACCEPTED)
                 .toList();
     }
 
-    // Buscar lugares rechazados
+    // Buscar lugares rechazados (más recientes primero)
     public List<Place> findRejectedPlaces() {
-        return repository.findAll().stream()
+        return repository.findAllByOrderByIdDesc().stream()
                 .filter(place -> place.getStatus() == PlaceStatus.REJECTED)
                 .toList();
     }
